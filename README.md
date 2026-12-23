@@ -1,8 +1,8 @@
 <h1>
   <picture>
-    <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/terminal/profile-compact.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/terminal/profile.png">
-    <img src="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/terminal/profile.gif" width="1000" alt="Derryl Ang, @derryl26. Computing student building web apps, games, and systems. Featured projects: LearnSphere and Luma Stack.">
+    <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/terminal/profile-cube-compact.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/terminal/profile-cube.png">
+    <img src="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/terminal/profile-cube.gif" width="1000" alt="Derryl Ang, @derryl26. Computing student building web apps, games, and systems. Featured projects: LearnSphere and Luma Stack.">
   </picture>
 </h1>
 
