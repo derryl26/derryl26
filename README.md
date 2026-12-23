@@ -1,36 +1,41 @@
 # Derryl Ang
 
-Computing student building web applications, browser games, and software systems.
+Computing student building web apps and games.
 
-## Featured projects
+## Featured work
 
-<p>
-  <a href="https://github.com/derryl26/LearnSphere">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/featured/learnsphere.png">
-      <img src="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/featured/learnsphere.gif" width="330" alt="LearnSphere course management preview. Open the repository.">
-    </picture>
-  </a>
-  <a href="https://derryl26.github.io/luma-stack-play/">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/featured/luma-stack.png">
-      <img src="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/featured/luma-stack.gif" width="330" alt="Luma Stack arcade preview. Play the game in your browser.">
-    </picture>
-  </a>
-</p>
+### LearnSphere
 
-**[LearnSphere](https://github.com/derryl26/LearnSphere)** · A group ASP.NET Core MVC app for course management, enrollment, and learning materials.  
-**[Luma Stack](https://derryl26.github.io/luma-stack-play/)** · A browser arcade game with six modes, including five rescue boards. [Game source](https://github.com/derryl26/luma-stack-play).
+Course enrollment and learning materials in a group web app with role-based access.
 
-## Project directory
+**[View LearnSphere](https://github.com/derryl26/LearnSphere)** · `C#` · `ASP.NET Core MVC`
 
-| Project | Stack | Focus |
-| --- | --- | --- |
-| [Airport Simulation](https://github.com/derryl26/Airport-Simulation-System) | Java | Threads coordinate shared runways, gates, and refueling. |
-| [Assessment Feedback System](https://github.com/derryl26/Assessment-Feedback-System--AFS-) | Java · Swing | Group desktop app for grading, assessments, and feedback. |
-| [Campus Food Court Kiosk](https://github.com/derryl26/Campus-Food-Court-Self-Order-Kiosk-System) | C++ | I built the session history module and stack-based undo. |
-| [Campus Food Delivery](https://github.com/derryl26/Campus-Food-Delivery-Management-System--CFdMs-) | C | Campus ordering, restaurant processing, and delivery workflows. |
-| [Laptop Repair Services](https://github.com/derryl26/Laptop-Repair-Services-Management-System) | Python | Group app for repairs, technician assignments, and payments. |
-| [Mini POS](https://github.com/derryl26/Mini-POS-System) | NASM · x86 | Console checkout with a shopping cart and totals. |
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/profile/preview-learnsphere.png">
+  <img src="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/profile/preview-learnsphere.gif" width="430" alt="LearnSphere workflow from courses to enrollment and learning materials.">
+</picture>
 
-[Browse all repositories](https://github.com/derryl26?tab=repositories)
+### Luma Stack
+
+A falling-block arcade game with six modes and five handcrafted rescue boards.
+
+**[Play Luma Stack](https://derryl26.github.io/luma-stack-play/)** · [Source code](https://github.com/derryl26/luma-stack-play) · `JavaScript`
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/profile/preview-luma-stack.png">
+  <img src="https://raw.githubusercontent.com/derryl26/derryl26/main/assets/profile/preview-luma-stack.gif" width="430" alt="A piece drops into the Luma Stack playfield beside the hold and next-piece previews.">
+</picture>
+
+## More projects
+
+<details>
+<summary>Browse six more projects</summary>
+
+- [Airport Simulation](https://github.com/derryl26/Airport-Simulation-System) · Java concurrency for shared runways, gates, and refueling.
+- [Assessment Feedback System](https://github.com/derryl26/Assessment-Feedback-System--AFS-) · Java Swing group app for assessments and grading.
+- [Campus Food Court Kiosk](https://github.com/derryl26/Campus-Food-Court-Self-Order-Kiosk-System) · I built the C++ session history and stack-based undo.
+- [Campus Food Delivery](https://github.com/derryl26/Campus-Food-Delivery-Management-System--CFdMs-) · C app for orders, restaurant processing, and deliveries.
+- [Laptop Repair Services](https://github.com/derryl26/Laptop-Repair-Services-Management-System) · Python group app for repair requests and technician assignments.
+- [Mini POS](https://github.com/derryl26/Mini-POS-System) · NASM x86 checkout with a cart and price totals.
+
+</details>
