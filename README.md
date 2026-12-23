@@ -1,32 +1,37 @@
 # Hi, I’m Derryl
 
-I’m a computing student who builds browser games, web apps, and simulations. I enjoy turning a small idea into something I can play, test, or use.
+I’m a computing student who builds browser games, web applications, and simulations.
 
 ## Featured project
 
-### Luma Stack
+[![Play Luma Stack, a falling-block browser game with six modes](./assets/luma-stack-cover.png)](https://derryl26.github.io/luma-stack-play/)
 
-An arcade falling-block game with six modes, adjustable keyboard controls, and local high scores. In **Save the Stack**, you have a limited number of drops to rescue five handcrafted boards and earn medals.
+**Luma Stack** has six modes, adjustable keyboard controls, and local high scores. Try **Save the Stack** to earn medals across five handcrafted rescue boards.
 
-**[Play Luma Stack](https://derryl26.github.io/luma-stack-play/)** · [Game repository and controls](https://github.com/derryl26/luma-stack-play)
+**[Play Luma Stack](https://derryl26.github.io/luma-stack-play/)** · [Source and controls](https://github.com/derryl26/luma-stack-play)
 
 ## Project directory
 
-### Education and feedback
+### Web and education
 
-| Project | Stack | What it does |
+| Project | Stack | What I built |
 | --- | --- | --- |
-| [LearnSphere](https://github.com/derryl26/LearnSphere) | C# · ASP.NET Core MVC | A group web app for course enrollment, material uploads, and role-based access. |
+| [LearnSphere](https://github.com/derryl26/LearnSphere) | C# · ASP.NET Core MVC | A group web app for course enrollment, learning materials, and role-based access. |
 | [Assessment Feedback System](https://github.com/derryl26/Assessment-Feedback-System--AFS-) | Java · Swing | A group desktop app for managing assessments, grades, and student feedback. |
 
-### Systems and simulations
+### Simulation and data structures
 
-| Project | Stack | What it does |
+| Project | Stack | What I built |
 | --- | --- | --- |
-| [Airport Simulation System](https://github.com/derryl26/Airport-Simulation-System) | Java · Concurrency | Multithreaded aircraft scheduling with shared runways, gates, and refueling. |
-| [Campus Food Court Kiosk](https://github.com/derryl26/Campus-Food-Court-Self-Order-Kiosk-System) | C++ | My session history module uses a LIFO stack for back navigation and undo. |
-| [Campus Food Delivery](https://github.com/derryl26/Campus-Food-Delivery-Management-System--CFdMs-) | C | A console app that models order placement, restaurant operations, and delivery. |
-| [Laptop Repair Services](https://github.com/derryl26/Laptop-Repair-Services-Management-System) | Python | A group console app for service requests, technician assignments, and payments. |
-| [Mini POS System](https://github.com/derryl26/Mini-POS-System) | NASM · x86 Assembly | A console checkout with a product list, shopping cart, and price totals. |
+| [Airport Simulation](https://github.com/derryl26/Airport-Simulation-System) | Java · Concurrency | Aircraft share a runway, gates, and refueling services in a multithreaded simulation. |
+| [Campus Food Court Kiosk](https://github.com/derryl26/Campus-Food-Court-Self-Order-Kiosk-System) | C++ | I built the session history module for back navigation and undo using a stack. |
+
+### Operations and commerce
+
+| Project | Stack | What I built |
+| --- | --- | --- |
+| [Campus Food Delivery](https://github.com/derryl26/Campus-Food-Delivery-Management-System--CFdMs-) | C | A console app for placing orders and coordinating restaurant and delivery workflows. |
+| [Laptop Repair Services](https://github.com/derryl26/Laptop-Repair-Services-Management-System) | Python | A group console app for repair requests, technician assignments, and payments. |
+| [Mini POS](https://github.com/derryl26/Mini-POS-System) | NASM · x86 Assembly | A console point-of-sale system with a product list, a cart, and checkout. |
 
 [Browse all repositories](https://github.com/derryl26?tab=repositories)
